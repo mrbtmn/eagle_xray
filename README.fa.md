@@ -27,12 +27,11 @@
 آن را کنار پنل دیگر (مانند 3X-UI) یا وب‌سرور دیگر نصب نکنید، چون پورت‌ها و سرویس‌ها تداخل پیدا می‌کنند.
 
 ## نصب
-به‌جای `YOUR_USERNAME` نام کاربری صاحب مخزن را بنویسید.
 
 </div>
 
 ```bash
-wget https://raw.githubusercontent.com/YOUR_USERNAME/eagle-vless-tls/main/eagle-vless-tls.sh
+wget https://raw.githubusercontent.com/mrbtmn/eagle-vless-tls/main/eagle-vless-tls.sh
 less eagle-vless-tls.sh
 sudo bash eagle-vless-tls.sh
 ```
