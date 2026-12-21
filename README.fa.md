@@ -31,7 +31,7 @@
 </div>
 
 ```bash
-wget https://raw.githubusercontent.com/mrbtmn/eagle-vless-tls/main/eagle-vless-tls.sh
+wget https://raw.githubusercontent.com/mrbtmn/eagle_xray/main/eagle-vless-tls.sh
 less eagle-vless-tls.sh
 sudo bash eagle-vless-tls.sh
 ```
