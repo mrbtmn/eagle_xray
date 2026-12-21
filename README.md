@@ -25,9 +25,8 @@ A single Bash script that installs and manages a personal VLESS + WebSocket + TL
 Do not install it next to another panel (such as 3X-UI) or web server, because ports and services will clash.
 
 ## Install
-Replace `YOUR_USERNAME` with the repository owner.
 ```bash
-wget https://raw.githubusercontent.com/YOUR_USERNAME/eagle-vless-tls/main/eagle-vless-tls.sh
+wget https://raw.githubusercontent.com/mrbtmn/eagle-vless-tls/main/eagle-vless-tls.sh
 less eagle-vless-tls.sh          # read it before running it as root
 sudo bash eagle-vless-tls.sh
 ```
