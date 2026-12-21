@@ -26,7 +26,7 @@ Do not install it next to another panel (such as 3X-UI) or web server, because p
 
 ## Install
 ```bash
-wget https://raw.githubusercontent.com/mrbtmn/eagle-vless-tls/main/eagle-vless-tls.sh
+wget https://raw.githubusercontent.com/mrbtmn/eagle_xray/main/eagle-vless-tls.sh
 less eagle-vless-tls.sh          # read it before running it as root
 sudo bash eagle-vless-tls.sh
 ```
